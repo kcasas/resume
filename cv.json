@@ -151,7 +151,7 @@
     },
     {
       "name": "Zendesk Slack Integration",
-      "url": "https://slack.com/apps/A9WFQ3M0B-zendesk",
+      "url": "https://slack.com/marketplace/A0221L31T4P",
       "description": "A Go integration for creating Zendesk tickets, subscribing to ticket events in Slack, and receiving Answer Bot suggestions.",
       "highlights": ["Go", "Slack"],
       "isActive": false,
