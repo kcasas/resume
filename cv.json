@@ -1,0 +1,235 @@
+{
+  "basics": {
+    "name": "Karl Dominik Casas",
+    "label": "Infrastructure Engineer",
+    "image": "profile.png",
+    "email": "karl.casas777@gmail.com",
+    "phone": "+63 915 233 0641",
+    "url": "https://kcasas.github.io/resume/",
+    "summary": "Infrastructure Engineer with a strong background in migrating applications to Kubernetes and automating DevOps tasks. Proficient in utilizing Infrastructure as Code (IaC) and implementing CI/CD pipelines. Adept at ensuring delivery of scalable, secure, and highly available infrastructure solutions.",
+    "location": {
+      "city": "",
+      "region": "Philippines"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "karl-dominik-casas-a832b461",
+        "url": "https://www.linkedin.com/in/karl-dominik-casas-a832b461/"
+      },
+      {
+        "network": "GitHub",
+        "username": "kcasas",
+        "url": "https://github.com/kcasas"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "EXUS · Remote",
+      "position": "Senior DevOps Engineer",
+      "url": "http://www.exus.co.uk",
+      "period": "Nov 2025 - Present",
+      "summary": "Initiated the AWS cloud infrastructure Terraform setup with Kubernetes (EKS).",
+      "highlights": []
+    },
+    {
+      "name": "Intellectsoft · Remote",
+      "position": "Senior DevOps Engineer",
+      "url": "https://www.intellectsoft.net",
+      "period": "Apr 2025 - Oct 2025",
+      "summary": "Deployed AWS and Azure Kubernetes clusters and managed associated infrastructure using Terraform. Supported client projects while improving and documenting processes.",
+      "highlights": []
+    },
+    {
+      "name": "Xevant · Remote",
+      "position": "Senior DevOps Engineer",
+      "url": "https://www.xevant.com",
+      "period": "May 2023 – Mar 2025",
+      "summary": "Responsible for adapting and migrating legacy workloads from EC2 and Ansible to EKS and Terraform. Technologies used include AWS, EKS, Spot.io, Terraform, Helm, Docker, and Argo.",
+      "highlights": [
+        "Provisioned and managed AWS EKS clusters across devops, development, staging, and production accounts.",
+        "Created reusable Terraform modules for EKS clusters and associated resources.",
+        "Containerized applications using Docker and managed their deployment on EKS with Helm.",
+        "Used Spot.io for node autoscaling and cost optimization while maintaining reliability.",
+        "Deployed and integrated Argo CD, Workflows, and Events to streamline CI/CD and automation.",
+        "Implemented Grafana, Prometheus, Thanos, and Loki for monitoring and troubleshooting Kubernetes workloads.",
+        "Collaborated with QA to deploy Selenium Grid and automate end-to-end tests with Argo CD.",
+        "Migrated legacy EC2 and Ansible workloads, including SonarQube and Uptime Kuma, to EKS."
+      ]
+    },
+    {
+      "name": "PayMongo Philippines, INC. · Remote",
+      "position": "Head of Infrastructure",
+      "url": "https://www.paymongo.com",
+      "period": "Oct 2020 – Apr 2023",
+      "summary": "Delivered scalable, secure, and highly available infrastructure and collaborated with engineering teams on deployment and automation.",
+      "highlights": [
+        "Led application migrations to Kubernetes using Infrastructure as Code and implemented container orchestration.",
+        "Designed CI/CD pipelines and implemented security practices and compliance controls.",
+        "Worked with engineering teams on AWS applications using Elastic Beanstalk, Lambda, CodePipeline, CodeBuild, and EKS.",
+        "Enabled QA teams to create automation pipelines for existing and upcoming applications.",
+        "Deployed and maintained tools including ngrok, Spinnaker, Grafana, Loki, HashiCorp Vault, OpenUnison, EKS Blueprints, bastion, PrestaShop, Magento, and WordPress.",
+        "Deployed data management tools including Metabase, Airbyte, and DataHub.",
+        "Contributed to maintaining PCI-DSS certification and administered Okta, Slack, and Google Workspace.",
+        "Used Terraform, Docker, Helm, and AWS services including EC2, ElastiCache, EFS, S3, Route 53, ALB, Certificate Manager, and RDS."
+      ]
+    },
+    {
+      "name": "Magic · Remote",
+      "position": "Senior Software Engineer",
+      "url": "https://getmagic.com",
+      "period": "Nov 2019 – Sep 2020",
+      "summary": "Maintained and improved internal tools for virtual assistants using Meteor, MongoDB, React, GraphQL, and AWS.",
+      "highlights": []
+    },
+    {
+      "name": "Zendesk · Philippines",
+      "position": "Senior Software Engineer",
+      "url": "https://zendesk.com",
+      "period": "Nov 2016 – Oct 2019",
+      "summary": "Created and maintained strategic integrations and contributed to Zendesk Integration Services, a set of microservices for declarative integrations.",
+      "highlights": [
+        "Used Go for Slack and Salesforce v2 integrations and contributed to internal Go libraries.",
+        "Developed and maintained PHP integrations for Shopify, Microsoft Teams, Outlook, and HubSpot.",
+        "Improved and documented PHP integration development environments and handovers.",
+        "Maintained WordPress Support, WordPress Chat, and Magento 1 plugins.",
+        "Developed a Shopify ZAF v2 app with React, Redux, and Zendesk Garden components.",
+        "Dockerized integrations and created unit and browser tests.",
+        "Led work on Slack Answer Bot functionality and localization, and Salesforce v2 error handling."
+      ]
+    },
+    {
+      "name": "Yilinker Inc · Philippines",
+      "position": "Senior Software Engineer",
+      "url": "",
+      "period": "Aug 2015 – Oct 2016",
+      "summary": "Worked at an e-commerce startup using Symfony 2, jQuery, Bootstrap, and AWS.",
+      "highlights": [
+        "Developed the wish list and cart system.",
+        "Implemented Dragon Pay, Easy Pay, and PayPal payment methods.",
+        "Improved product search using Elasticsearch."
+      ]
+    },
+    {
+      "name": "GoAbroad Inc · Philippines",
+      "position": "Web Developer",
+      "url": "https://www.goabroad.com/",
+      "period": "Mar 2013 – Jul 2015",
+      "summary": "Refactored parts of the administration website and led research and development on new technologies.",
+      "highlights": [
+        "Developed GoEvaluator, a review system for travelers and travel providers, using Laravel, Angular, and Git.",
+        "Refactored administration features using Symfony 1 and jQuery.",
+        "Managed and mentored interns who developed the first iteration of GapLabs."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of the Philippines",
+      "url": "https://up.edu.ph/",
+      "area": "B.S. in Computer Science",
+      "period": "2009 – 2013"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Zendesk Salesforce Integration v2",
+      "url": "https://support.zendesk.com/hc/en-us/articles/360038232533-Setting-up-the-Zendesk-for-Salesforce-integration",
+      "description": "Synchronizes tickets, contacts, and organizations between Zendesk and Salesforce. Developed in Go alongside Zendesk Integration Services.",
+      "highlights": ["Go", "Salesforce"],
+      "isActive": false,
+      "github": ""
+    },
+    {
+      "name": "ZIS Transform",
+      "url": "",
+      "description": "A Zendesk Integration Services microservice for declaratively transforming JSON payloads between pipeline tasks.",
+      "highlights": ["Microservices"],
+      "isActive": false,
+      "github": ""
+    },
+    {
+      "name": "Zendesk Slack Integration",
+      "url": "https://slack.com/apps/A9WFQ3M0B-zendesk",
+      "description": "A Go integration for creating Zendesk tickets, subscribing to ticket events in Slack, and receiving Answer Bot suggestions.",
+      "highlights": ["Go", "Slack"],
+      "isActive": false,
+      "github": ""
+    },
+    {
+      "name": "Zendesk Shopify Integration",
+      "url": "https://apps.shopify.com/zendesk",
+      "description": "A Shopify app and PHP middleware that display customer and order information in the Zendesk ticket sidebar.",
+      "highlights": ["PHP", "React", "Redux"],
+      "isActive": false,
+      "github": ""
+    },
+    {
+      "name": "Zendesk PHP API Client",
+      "url": "https://github.com/zendesk/zendesk_api_client_php",
+      "description": "Contributed to Zendesk's official open-source PHP API client.",
+      "highlights": ["PHP"],
+      "isActive": false,
+      "github": ""
+    },
+    {
+      "name": "Zendesk Chat WordPress plugin",
+      "url": "https://wordpress.org/plugins/zopim-live-chat/",
+      "description": "Maintained a plugin that installs the Zendesk Chat widget on WordPress pages.",
+      "highlights": ["WordPress"],
+      "isActive": false,
+      "github": ""
+    },
+    {
+      "name": "Yilinker",
+      "url": "",
+      "description": "An e-commerce startup in the Philippines.",
+      "highlights": ["Symfony", "Elasticsearch"],
+      "isActive": false,
+      "github": ""
+    },
+    {
+      "name": "GoEvaluator",
+      "url": "http://goevaluator.goabroad.com",
+      "description": "A tool for travel providers to create customizable review forms, developed as an engineering R&D project.",
+      "highlights": ["Laravel", "Angular", "Git"],
+      "isActive": false,
+      "github": ""
+    },
+    {
+      "name": "GoAbroad",
+      "url": "https://www.goabroad.com",
+      "description": "Travel listing directory built with Symfony 1, jQuery, and Bootstrap.",
+      "highlights": ["Symfony", "jQuery", "Bootstrap"],
+      "isActive": false,
+      "github": ""
+    }
+  ],
+  "skills": [
+    { "name": "AWS" },
+    { "name": "Kubernetes" },
+    { "name": "Terraform" },
+    { "name": "Docker" },
+    { "name": "Helm" },
+    { "name": "Argo CD" },
+    { "name": "Spinnaker" },
+    { "name": "Grafana" },
+    { "name": "Prometheus" },
+    { "name": "Go" },
+    { "name": "PHP" },
+    { "name": "React" },
+    { "name": "GraphQL" },
+    { "name": "MongoDB" }
+  ],
+  "languages": [
+    { "language": "English", "fluency": "Professional" },
+    { "language": "Filipino", "fluency": "Native" }
+  ],
+  "interests": [
+    { "name": "Cloud-native infrastructure" },
+    { "name": "DevOps automation" },
+    { "name": "Open source software" },
+    { "name": "Homelab projects" }
+  ]
+}

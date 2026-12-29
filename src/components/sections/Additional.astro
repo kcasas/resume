@@ -1,0 +1,28 @@
+---
+import Section from "../Section.astro"
+import { getCV, type Lang } from "@/i18n"
+
+const { lang } = Astro.props as { lang: Lang }
+const { languages, interests } = getCV(lang)
+---
+
+<Section title="Languages">
+  <ul>
+    {languages.map(({ language, fluency }) => <li>{language} · {fluency}</li>)}
+  </ul>
+</Section>
+
+<Section title="Interests">
+  <ul>
+    {interests.map(({ name }) => <li>{name}</li>)}
+  </ul>
+</Section>
+
+<style>
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.375rem 1rem;
+    font-size: 0.9375rem;
+  }
+</style>

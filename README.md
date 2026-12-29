@@ -1,60 +1,26 @@
-<a href="https://jekyll-themes.com">
-<img src="https://img.shields.io/badge/featured%20on-JT-red.svg" height="20" alt="Jekyll Themes Shield" >
-</a>
+# Karl Dominik Casas — Resume
 
-# Orbit
-> This theme is designed by Xiaoying Riley at [3rd Wave Media](http://themes.3rdwavemedia.com/). 
-> Visit her [website](http://themes.3rdwavemedia.com/) for more themes.
+An Astro resume based on [Minimalist Portfolio JSON](https://github.com/midudev/minimalist-portfolio-json).
 
-I have made this into a Jekyll Theme. Checkout the live demo [here](https://webjeda.com/online-cv/).
+## Local preview
 
-<table>
-  <tr>
-    <th>Desktop</th>
-    <th>Mobile</th>
-  </tr>
-  <tr>
-    <td>
-        <img src="https://webjeda.com/online-cv/assets/images/desktop.png?raw=true" width="600"/>
-    </td>
-    <td>
-        <img src="https://webjeda.com/online-cv/assets/images/mobile.png?raw=true" width="250"/>
-    </td>
-  </tr>
-</table>
+Install Node.js 22.23.4 or newer and npm 9.6.5 or newer, then run:
 
-## Installation
+```sh
+npm ci
+npm run dev
+```
 
-* [Fork](https://github.com/sharu725/online-cv/fork) the repository
-* Delete the `gh-pages` branch
-* Re-create the `gh-pages` branch
-* Go to settings and set Github Pages source as master.
-* Your new site should be ready at `https://username.github.io/online-cv/`
+Open <http://localhost:4321/resume/>. Run `npm run build` to type-check and build the site, or `npm run preview` to preview a production build.
 
-Change all the details from one place: ``_data/data.yml``
+## Editing
 
-Watch my [video](https://www.youtube.com/embed/T2nx6tj-ZH4) on installation.
+Edit `cv.json` to update the resume. Work experience and education use a `period` string, so partial or unknown dates do not need to be invented. Replace `public/profile.png` to update the profile picture.
 
-## Skins
+## Deployment
 
-There are 6 color schemes available:
+The site is configured for `https://kcasas.github.io/resume/`. In GitHub repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The deployment workflow builds and publishes pushes to `master` and `gh-pages`; it can also be run manually. Change `site` and `base` in `astro.config.mjs` if deploying elsewhere.
 
-| Blue | Turquoise | Green |
-|---------|---------|---------|
-| <img src="https://webjeda.com/online-cv/assets/images/blue.jpg" width="300"/> | <img src="https://webjeda.com/online-cv/assets/images/turquoise.jpg" width="300"/> | <img src="https://webjeda.com/online-cv/assets/images/green.jpg" width="300"/> |
+## Credits and licenses
 
-| Berry | Orange | Ceramic |
-|---------|---------|---------|
-| <img src="https://webjeda.com/online-cv/assets/images/berry.jpg" width="300"/> | <img src="https://webjeda.com/online-cv/assets/images/orange.jpg" width="300"/> | <img src="https://webjeda.com/online-cv/assets/images/ceramic.jpg" width="300"/> |
-
-## Credits
-
-Thanks to [Nelson Estevão](https://github.com/nelsonmestevao) for all the [contributions](https://github.com/sharu725/online-cv/commits?author=nelsonmestevao).
-
-Thanks to [t-h-e(sfrost)](https://github.com/t-h-e) for all the [contributions](https://github.com/sharu725/online-cv/commits?author=t-h-e).
-
-Check out for more themes: [**Jekyll Themes**](http://jekyll-themes.com).
-
-## License
-
-This project is licensed under the [MIT license](LICENSE.txt).
+The Astro design is adapted from [Minimalist Portfolio JSON](https://github.com/midudev/minimalist-portfolio-json), by [midudev](https://midu.dev), based on a design by [Bartosz Jarocki](https://github.com/BartoszJarocki/cv). Its license is in `LICENSE-minimalist-portfolio.txt`; the license for assets retained from the previous theme is in `LICENSE.txt`. The bundled font license is in `src/assets/fonts/OFL.txt`.
