@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Karl Dominik Casas",
-    "label": "Infrastructure Engineer",
+    "label": "Platform Engineer",
     "image": "profile.png",
     "email": "karl.casas777@gmail.com",
     "phone": "+63 915 233 0641",
     "url": "https://kcasas.github.io/resume/",
-    "summary": "Infrastructure Engineer with a strong background in migrating applications to Kubernetes and automating DevOps tasks. Proficient in utilizing Infrastructure as Code (IaC) and implementing CI/CD pipelines. Adept at ensuring delivery of scalable, secure, and highly available infrastructure solutions.",
+    "summary": "Platform Engineer with a strong background in migrating applications to Kubernetes and automating DevOps tasks. Proficient in utilizing Infrastructure as Code (IaC) and implementing CI/CD pipelines. Adept at ensuring delivery of scalable, secure, and highly available infrastructure solutions.",
     "location": {
       "city": "",
       "region": "Philippines"
@@ -30,16 +30,30 @@
       "position": "Senior DevOps Engineer",
       "url": "http://www.exus.co.uk",
       "period": "Nov 2025 - Present",
-      "summary": "Initiated the AWS cloud infrastructure Terraform setup with Kubernetes (EKS).",
-      "highlights": []
+      "summary": "Started the AWS Terraform modules with parity to existing Azure modules. Deployed and manages Azure Kubernetes deployment of EXUS products for https://www.cibc.com client.",
+      "highlights": [
+        "Started and created most of the AWS terraform modules.",
+        "Restructured terraform modules to improve maintainability and consistency across AWS and Azure deployments.",
+        "Introduced Terragrunt with Atlantis",
+        "Implemented Sysdig scanning to strengthen security by having vulnerability scanning in Clusters and in Cloud providers",
+        "Implemented image registry caching significantly reducing dependency on public registries and minimizing image pull rate-limiting issues.",
+        "Implemented AWS Karpenter node autoscaling, enabling efficient use of Spot instances and improving infrastructure cost optimization while maintaining scalability.",
+        "Managed CIBC deployments, troubleshooting, and ongoing platform support to ensure successful and on-time deliveries."
+      ]
     },
     {
       "name": "Intellectsoft · Remote",
       "position": "Senior DevOps Engineer",
       "url": "https://www.intellectsoft.net",
       "period": "Apr 2025 - Oct 2025",
-      "summary": "Deployed AWS and Azure Kubernetes clusters and managed associated infrastructure using Terraform. Supported client projects while improving and documenting processes.",
-      "highlights": []
+      "summary": "Deployed and managed Kubernetes clusters on AWS and Azure for client AI products, integrating tools such as Langfuse and LangChain to support AI workloads.",
+      "highlights": [
+        "Refactored AWS infrastructure modules to accelerate client deployments.",
+        "Developed a validation script to detect common misconfigurations in Helm values files.",
+        "Automated shared configuration across multiple Helm charts to reduce duplication and improve maintainability.",
+        "Streamlined client onboarding documentation to clarify dependencies and improve project handoffs.",
+        "Onboarded four clients and deployed their AI workloads across AWS and Azure Kubernetes environments."
+      ]
     },
     {
       "name": "Xevant · Remote",
@@ -208,26 +222,32 @@
   ],
   "skills": [
     { "name": "AWS" },
+    { "name": "Azure" },
     { "name": "Kubernetes" },
     { "name": "Terraform" },
+    { "name": "CI/CD" },
+    { "name": "Argo CD" },
     { "name": "Docker" },
     { "name": "Helm" },
-    { "name": "Argo CD" },
-    { "name": "Spinnaker" },
     { "name": "Grafana" },
     { "name": "Prometheus" },
+    { "name": "Postgres" },
+    { "name": "Istio" },
+    { "name": "Superset" },
+    { "name": "Keycloak" },
+    { "name": "Langfuse" },
+    { "name": "Keda" },
+    { "name": "Kyverno" },
     { "name": "Go" },
-    { "name": "PHP" },
     { "name": "React" },
-    { "name": "GraphQL" },
-    { "name": "MongoDB" }
+    { "name": "GraphQL" }
   ],
   "languages": [
     { "language": "English", "fluency": "Professional" },
     { "language": "Filipino", "fluency": "Native" }
   ],
   "interests": [
-    { "name": "Cloud-native infrastructure" },
+    { "name": "Cloud infrastructure" },
     { "name": "DevOps automation" },
     { "name": "Open source software" },
     { "name": "Homelab projects" }
