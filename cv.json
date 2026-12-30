@@ -26,19 +26,27 @@
   },
   "work": [
     {
+      "name": "Zatoria · Startup",
+      "position": "Senior Platform Engineer",
+      "url": "https://zatoria.net",
+      "period": "Nov 2026 - Present",
+      "summary": "Responsible for Platform needs including infrastructure management, automation, and ensuring the scalability and reliability of the platform.",
+      "highlights": []
+    },
+    {
       "name": "EXUS · Remote",
-      "position": "Senior DevOps Engineer",
+      "position": "Senior Platform Engineer",
       "url": "http://www.exus.co.uk",
       "period": "Nov 2025 - Present",
-      "summary": "Started the AWS Terraform modules with parity to existing Azure modules. Deployed and manages Azure Kubernetes deployment of EXUS products for https://www.cibc.com client.",
+      "summary": "Initiated AWS Terraform module development to achieve feature parity with existing Azure modules. Deployed and managed EXUS products on Azure Kubernetes Service (AKS) for CIBC(https://www.cibc.com).",
       "highlights": [
-        "Started and created most of the AWS terraform modules.",
-        "Restructured terraform modules to improve maintainability and consistency across AWS and Azure deployments.",
-        "Introduced Terragrunt with Atlantis",
-        "Implemented Sysdig scanning to strengthen security by having vulnerability scanning in Clusters and in Cloud providers",
-        "Implemented image registry caching significantly reducing dependency on public registries and minimizing image pull rate-limiting issues.",
-        "Implemented AWS Karpenter node autoscaling, enabling efficient use of Spot instances and improving infrastructure cost optimization while maintaining scalability.",
-        "Managed CIBC deployments, troubleshooting, and ongoing platform support to ensure successful and on-time deliveries."
+        "Designed and developed the majority of the AWS Terraform modules.",
+        "Restructured Terraform modules to improve maintainability and consistency across AWS and Azure deployments.",
+        "Integrated Terragrunt with Atlantis to streamline infrastructure provisioning and deployment workflows.",
+        "Implemented Sysdig vulnerability scanning across Kubernetes clusters and cloud environments.",
+        "Introduced container image registry caching to reduce reliance on public registries and mitigate image pull rate limits.",
+        "Implemented Karpenter for dynamic Kubernetes node autoscaling on AWS, optimizing Spot Instance utilization and infrastructure costs.",
+        "Managed CIBC deployments, troubleshooting, and ongoing platform support to ensure timely delivery."
       ]
     },
     {
