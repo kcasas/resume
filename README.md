@@ -24,3 +24,5 @@ The site is configured for `https://kcasas.github.io/resume/`. In GitHub reposit
 ## Credits and licenses
 
 The Astro design is adapted from [Minimalist Portfolio JSON](https://github.com/midudev/minimalist-portfolio-json), by [midudev](https://midu.dev), based on a design by [Bartosz Jarocki](https://github.com/BartoszJarocki/cv). Its license is in `LICENSE-minimalist-portfolio.txt`; the license for assets retained from the previous theme is in `LICENSE.txt`. The bundled font license is in `src/assets/fonts/OFL.txt`.
+
+Additional skill icons are from [theSVG](https://github.com/glincker/thesvg) and [Devicon](https://github.com/devicons/devicon). Their licenses are in `public/icon-licenses.txt`.

@@ -24,6 +24,8 @@ import MongoDB from "@/icons/mongo.astro"
 import Deno from "@/icons/deno.astro"
 import GraphQL from "@/icons/graphql.astro"
 import Stripe from "@/icons/stripe.astro"
+import theSvg from "@iconify-json/thesvg/icons.json"
+import devicon from "@iconify-json/devicon-plain/icons.json"
 
 const SKILLS_ICONS: Record<string, any> = {
   HTML,
@@ -51,6 +53,26 @@ const SKILLS_ICONS: Record<string, any> = {
   Stripe,
 }
 
+const SKILL_SVGS: Record<string, { body: string; width?: number; height?: number }> = {
+  Azure: { ...devicon.icons.azure, width: 128, height: 128 },
+  Kubernetes: theSvg.icons.kubernetes,
+  "CI/CD": {
+    body: '<path d="M7 6h10M7 18h10M6 8v8m12-8v8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="6" r="3" fill="currentColor"/><circle cx="18" cy="6" r="3" fill="currentColor"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="18" cy="18" r="3" fill="currentColor"/>'
+  },
+  "Argo CD": theSvg.icons.argo,
+  Helm: theSvg.icons.helm,
+  Grafana: theSvg.icons.grafana,
+  Prometheus: theSvg.icons.prometheus,
+  Postgres: theSvg.icons.postgresql,
+  Istio: theSvg.icons.istio,
+  Superset: theSvg.icons["apache-superset"],
+  Keycloak: theSvg.icons.keycloak,
+  Langfuse: theSvg.icons.langfuse,
+  Keda: theSvg.icons.keda,
+  Kyverno: { ...devicon.icons.kyverno, width: 128, height: 128 },
+  Go: theSvg.icons.go
+}
+
 const { lang } = Astro.props as { lang: Lang }
 const { skills } = getCV(lang)
 const t = useTranslations(lang)
@@ -62,10 +84,19 @@ const t = useTranslations(lang)
       skills.map(({ name }) => {
         const iconName = name === "Next.js" ? "Next" : name
         const Icon = SKILLS_ICONS[iconName]
+        const svg = SKILL_SVGS[name]
 
         return (
           <li>
             {Icon && <Icon />}
+            {svg && (
+              <svg
+                viewBox={`0 0 ${svg.width ?? 24} ${svg.height ?? 24}`}
+                aria-hidden="true"
+                focusable="false"
+                set:html={svg.body}
+              />
+            )}
             <span>{name}</span>
           </li>
         )
